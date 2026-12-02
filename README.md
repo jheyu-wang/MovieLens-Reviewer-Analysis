@@ -1,6 +1,6 @@
 # MovieLens Reviewer Analysis
 
-MMGMT 724 Final Research Project — Group #5: Yuxuan Liu, Ruikang Wang, Yiran (Lexi) Wang, Sergei Chernyshev, Junyi Wu, Zheyu Wang
+MMGMT 724 Final Research Project — Group #5:Ruikang Wang, Yiran (Lexi) Wang, Sergei Chernyshev, Junyi Wu, Zheyu Wang
 
 ## 1. Project Objective
 
