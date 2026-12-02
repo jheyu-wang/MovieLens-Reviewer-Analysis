@@ -1,3 +1,5 @@
+################ MMGMT 724 - Group Project - 01_data_cleaning.R ################
+# Group #5: Ruikang Wang, Yiran (Lexi) Wang, Sergei Chernyshev, Junyi Wu, Zheyu Wang
 
 install.packages("tidyverse")
 library(tidyverse)

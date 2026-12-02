@@ -1,4 +1,5 @@
 ################ MMGMT 724 - Group Project - 03_analysis.R ################
+# Group #5: Ruikang Wang, Yiran (Lexi) Wang, Sergei Chernyshev, Junyi Wu, Zheyu Wang
 
 ################ 0. SETUP ################
 # install.packages("fixest")   # run once
